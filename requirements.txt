@@ -1,0 +1,12 @@
+streamlit>=1.45,<2
+groq>=0.30
+pypdf>=5
+python-docx>=1.1
+python-pptx>=1.0
+requests>=2.31
+beautifulsoup4>=4.12
+youtube-transcript-api>=1.0
+edge-tts>=7.0
+gTTS>=2.5
+imageio-ffmpeg>=0.5
+pillow>=10.1
